@@ -1,0 +1,7 @@
+# Chroma vector database - rebuilt automatically from incident-reports/ by assistant.py
+chroma_db/
+__pycache__/
+
+# Demo video is hosted on OneDrive (over GitHub's 100 MB limit); presentation scratch file
+*.mp4
+vehicle-demo.txt
